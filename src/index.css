@@ -1,0 +1,13 @@
+/*
+  Este archivo se deja intencionalmente vacío.
+
+  Todo el diseño de Construmax (paleta, tipografía, layout, componentes)
+  vive en src/styles.css, que se importa desde App.jsx y se carga
+  después de este archivo. Mantener este archivo sin reglas evita
+  que el boilerplate por defecto de Vite (anchos fijos en #root,
+  fuentes distintas en h1/h2, variables --bg/--text/--border propias
+  del demo, etc.) vuelva a pisar los estilos reales del proyecto.
+
+  Si en algún momento quitas el import de este archivo en main.jsx,
+  el proyecto sigue funcionando exactamente igual.
+*/
